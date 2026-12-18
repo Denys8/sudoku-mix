@@ -1,0 +1,20 @@
+# Site settings for the public GitHub Pages repository (see README.md).
+
+title: Sudoku Mix
+description: Privacy policy and support for Sudoku Mix, a Sudoku app for iPhone and iPad.
+
+# The name the app is sold under in App Store Connect (an Individual account
+# shows the account holder's legal name as the seller).
+developer_name: "Denys Yevtushenko"
+
+# The address players write to. It is shown on every page.
+support_email: "yevtushenko.developer@gmail.com"
+
+# The day the privacy policy takes effect: the day the site is published.
+# Change both when the policy changes.
+policy_date_en: "December 18, 2026"
+policy_date_uk: "18 грудня 2026 р."
+
+# README.md describes this folder; it is not a page of the site.
+exclude:
+  - README.md
